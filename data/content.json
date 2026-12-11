@@ -1,0 +1,2158 @@
+{
+  "Agrivita": {
+    "sections": {
+      "Topbar": {
+        "variants": {
+          "AgrivitaTopbar1": {
+            "phone": "+1 000-000-000",
+            "phoneHref": "tel:+1000000000",
+            "email": "info@xyz.com",
+            "emailHref": "mailto:info@xyz.com",
+            "social": [
+              {
+                "name": "Facebook",
+                "icon": "facebook",
+                "href": "https://www.facebook.com/"
+              },
+              {
+                "name": "X",
+                "icon": "twitter",
+                "href": "https://x.com/"
+              },
+              {
+                "name": "LinkedIn",
+                "icon": "linkedin",
+                "href": "https://www.linkedin.com/"
+              },
+              {
+                "name": "YouTube",
+                "icon": "youtube",
+                "href": "https://www.youtube.com/"
+              },
+              {
+                "name": "Instagram",
+                "icon": "instagram",
+                "href": "https://www.instagram.com/"
+              }
+            ]
+          }
+        }
+      },
+      "Header": {
+        "variants": {
+          "AgrivitaHeader1": {
+            "logo": "/logo.webp",
+            "logoAlt": "Agrivita Logo",
+            "links": [
+              {
+                "name": "Home",
+                "href": "/",
+                "active": true,
+                "hasDropdown": false
+              },
+              {
+                "name": "About",
+                "href": "/about",
+                "hasDropdown": false
+              },
+              {
+                "name": "Team",
+                "href": "/team",
+                "hasDropdown": false
+              },
+              {
+                "name": "Services",
+                "href": "/services",
+                "hasDropdown": false
+              },
+              {
+                "name": "Partner",
+                "href": "/partner",
+                "hasDropdown": false
+              },
+              {
+                "name": "Blog",
+                "href": "/blog",
+                "hasDropdown": false
+              },
+              {
+                "name": "FAQ",
+                "href": "/faq",
+                "hasDropdown": false
+              }
+            ],
+            "button": "Contact",
+            "buttonHref": "/contact"
+          }
+        }
+      },
+      "Hero": {
+        "variants": {
+          "AgrivitaHero1": {
+            "eyebrow": "INVEST SMARTER. LIVE BRIGHTER.",
+            "titleLine1Prefix": "Strategic ",
+            "titleHighlight": "Investments",
+            "titleLine2": "for a Brighter Tomorrow",
+            "description": "At NorthVale Capital, we help individuals and businesses build, protect, and grow their wealth with expert guidance and personalized investment solutions.",
+            "primaryButton": {
+              "text": "Get a Free Consultation",
+              "href": "/contact"
+            },
+            "secondaryButton": {
+              "text": "Our Services",
+              "href": "/services"
+            },
+            "backgroundImage": "/heros.webp",
+            "backgroundAlt": "Strategic financial investments and wealth advisory"
+          }
+        }
+      },
+      "About": {
+        "variants": {
+          "AgrivitaAbout1": {
+            "eyebrow": "ABOUT US",
+            "titleLine1": "Your Trusted Partner",
+            "titleHighlight": "in Wealth Creation",
+            "paragraph1Prefix": "At ",
+            "brandName": "NorthVale Capital",
+            "paragraph1AfterBrand": ", we believe that financial success is built on clarity, discipline, and the right guidance. Our goal is to help individuals and businesses make informed investment decisions that create long-term value and financial security.",
+            "paragraph2": "With a client-first mindset and deep market expertise, we provide personalized investment solutions tailored to your goals. Whether you are planning for the future, building your portfolio, or seeking strategic wealth growth, we are here to guide you at every step with integrity, transparency, and a long-term perspective.",
+            "buttonText": "Learn More About Us",
+            "buttonHref": "/about",
+            "image": "/about.webp",
+            "imageAlt": "Financial advisor consulting with client"
+          }
+        }
+      },
+      "Services": {
+        "variants": {
+          "AgrivitaServices1": {
+            "eyebrow": "OUR SERVICES",
+            "titleLine1": "Smart Strategies",
+            "titleHighlight": "for a Secure Future",
+            "description": "At NorthVista Capital, we offer a comprehensive range of investment and strategic services designed to help you grow, protect, and manage your wealth with confidence.",
+            "buttonText": "All Services",
+            "buttonHref": "/services",
+            "items": [
+              {
+                "slug": "wealth-management",
+                "title": "Wealth Management",
+                "description": "Personalized strategies to help you grow and preserve your wealth for the long term.",
+                "image": "/service-1.webp",
+                "imageAlt": "Wealth Management with rising coin stacks",
+                "buttonText": "Learn More",
+                "href": "/services/wealth-management"
+              },
+              {
+                "slug": "retirement-planning",
+                "title": "Retirement Planning",
+                "description": "Plan today for a financially independent tomorrow with customized retirement solutions.",
+                "image": "/service-2.webp",
+                "imageAlt": "Retirement Planning coin jar with growing plant",
+                "buttonText": "Learn More",
+                "href": "/services/retirement-planning"
+              },
+              {
+                "slug": "investments-advisory",
+                "title": "Investments Advisory",
+                "description": "Expert guidance to help you make informed investment decisions aligned with your goals.",
+                "image": "/service-3.webp",
+                "imageAlt": "Investments Advisory financial chart analysis",
+                "buttonText": "Learn More",
+                "href": "/services/investments-advisory"
+              },
+              {
+                "slug": "estate-legacy-planning",
+                "title": "Estate & Legacy Planning",
+                "description": "Protect your assets and create a lasting legacy for your loved ones.",
+                "image": "/service-4.webp",
+                "imageAlt": "Estate and Legacy Planning with model house and coins",
+                "buttonText": "Learn More",
+                "href": "/services/estate-legacy-planning"
+              }
+            ]
+          }
+        }
+      },
+      "Process": {
+        "variants": {
+          "AgrivitaProcess1": {
+            "eyebrow": "OUR PROCESS",
+            "titleLine1": "A Simple Path to",
+            "titleHighlight": "Financial Success",
+            "description": "01. a proven process to help you achieve your financial goals, from planning to prosperity, at every stage of your investment journey.",
+            "image": "/proccess.webp",
+            "imageAlt": "Financial advisor reviewing strategy charts with laptop",
+            "steps": [
+              {
+                "number": "01",
+                "title": "Understand Your Goals",
+                "description": "We listen to what you want to achieve and assess your situation."
+              },
+              {
+                "number": "02",
+                "title": "Create a Strategy",
+                "description": "We design a tailored financial plan to meet your goals."
+              },
+              {
+                "number": "03",
+                "title": "Implement Solutions",
+                "description": "We put your plan into action with expert guidance."
+              },
+              {
+                "number": "04",
+                "title": "Monitor & Grow",
+                "description": "We review, adjust and help you stay on track for long-term success."
+              }
+            ],
+            "stats": [
+              {
+                "icon": "clients",
+                "value": "500+",
+                "label": "Happy Clients"
+              },
+              {
+                "icon": "experience",
+                "value": "15+",
+                "label": "Years of Experience"
+              },
+              {
+                "icon": "assets",
+                "value": "₹2,000+ Cr",
+                "label": "Assets Under Advisory"
+              }
+            ]
+          }
+        }
+      },
+      "Testimonials": {
+        "variants": {
+          "AgrivitaTestimonials1": {
+            "eyebrow": "TESTIMONIALS",
+            "titleLine1": "What Our",
+            "titleHighlight": "Clients Say",
+            "buttonText": "View All Testimonials",
+            "buttonHref": "/testimonials",
+            "items": [
+              {
+                "name": "Rafael Mendes",
+                "role": "Financial Professional",
+                "quote": "I've been a client of NorthVista Capital for over 5 years. Their advice and personalized approach have helped me achieve my financial goals.",
+                "image": "/review-1.webp",
+                "imageAlt": "Rafael Mendes portrait",
+                "rating": 5
+              },
+              {
+                "name": "Priya Sharma",
+                "role": "Product Professional",
+                "quote": "NorthVista Capital's team truly understands my financial needs and provides tailored solutions. I feel confident about my future.",
+                "image": "/review-2.webp",
+                "imageAlt": "Priya Sharma portrait",
+                "rating": 5
+              },
+              {
+                "name": "Amit Kapoor",
+                "role": "Business Owner",
+                "quote": "The expertise and commitment of NorthVista Capital are outstanding. Their guidance has helped me grow my wealth with confidence.",
+                "image": "/review-3.webp",
+                "imageAlt": "Amit Kapoor portrait",
+                "rating": 5
+              }
+            ]
+          }
+        }
+      },
+      "Blogs": {
+        "variants": {
+          "AgrivitaBlogs1": {
+            "eyebrow": "OUR BLOGS",
+            "titleLine1": "Insights to Help You",
+            "titleLine2Prefix": "Make ",
+            "titleHighlight": "Smarter Financial",
+            "buttonText": "View All Blogs",
+            "buttonHref": "/blog",
+            "items": [
+              {
+                "slug": "smart-investment-strategies",
+                "day": "12",
+                "monthYear": "Nov 2024",
+                "category": "INVESTMENT",
+                "title": "5 Smart Investment Strategies for Long-Term Wealth",
+                "description": "Discover practical investment strategies that can help you build and grow your wealth over time with confidence.",
+                "image": "/blog-1.webp",
+                "imageAlt": "Growing plants on stacks of coins",
+                "buttonText": "Read More",
+                "href": "/blog/smart-investment-strategies"
+              },
+              {
+                "slug": "plan-finances-secure-future",
+                "day": "08",
+                "monthYear": "Jun 2024",
+                "category": "FINANCIAL PLANNING",
+                "title": "How to Plan Your Finances for a Secure Future",
+                "description": "A step-by-step guide to managing your income, expenses, and savings for long-term financial security.",
+                "image": "/blog-2.webp",
+                "imageAlt": "Financial planning with model house and coins",
+                "buttonText": "Read More",
+                "href": "/blog/plan-finances-secure-future"
+              },
+              {
+                "slug": "retirement-planning-30s",
+                "day": "04",
+                "monthYear": "Sep 2024",
+                "category": "RETIREMENT",
+                "title": "The Importance of Retirement Planning in Your 30s",
+                "description": "Start early and enjoy a financially independent future. Learn why your 30s are the best time to plan for retirement.",
+                "image": "/blog-3.webp",
+                "imageAlt": "Dropping coin into pink piggy bank",
+                "buttonText": "Read More",
+                "href": "/blog/retirement-planning-30s"
+              },
+              {
+                "slug": "manage-wealth-changing-economy",
+                "day": "28",
+                "monthYear": "Aug 2024",
+                "category": "WEALTH MANAGEMENT",
+                "title": "Tips to Manage Your Wealth in a Changing Economy",
+                "description": "Explore expert tips to protect and grow your wealth, even during market fluctuations and economic shifts.",
+                "image": "/blog-4.webp",
+                "imageAlt": "Financial charts and calculator on desk",
+                "buttonText": "Read More",
+                "href": "/blog/manage-wealth-changing-economy"
+              }
+            ]
+          }
+        }
+      },
+      "Footer": {
+        "variants": {
+          "AgrivitaFooter1": {
+            "logo": "/footer-logo.webp",
+            "logoAlt": "Agrivita Logo",
+            "description": "Plan for a better future, with innovative financial solutions, expert guidance, and a commitment to your success.",
+            "social": [
+              {
+                "name": "Facebook",
+                "icon": "facebook",
+                "href": "https://www.facebook.com/"
+              },
+              {
+                "name": "X",
+                "icon": "twitter",
+                "href": "https://x.com/"
+              },
+              {
+                "name": "Instagram",
+                "icon": "instagram",
+                "href": "https://www.instagram.com/"
+              },
+              {
+                "name": "YouTube",
+                "icon": "youtube",
+                "href": "https://www.youtube.com/"
+              }
+            ],
+            "quickLinksTitle": "Quick Links",
+            "quickLinks": [
+              {
+                "name": "Home",
+                "href": "/"
+              },
+              {
+                "name": "About Us",
+                "href": "/about"
+              },
+              {
+                "name": "Team",
+                "href": "/team"
+              },
+              {
+                "name": "Services",
+                "href": "/services"
+              },
+              {
+                "name": "Partner",
+                "href": "/partner"
+              },
+              {
+                "name": "Blog",
+                "href": "/blog"
+              },
+              {
+                "name": "FAQ",
+                "href": "/faq"
+              },
+              {
+                "name": "Contact Us",
+                "href": "/contact"
+              }
+            ],
+            "servicesTitle": "Our Services",
+            "servicesLinks": [
+              {
+                "name": "Wealth Management",
+                "href": "/services/wealth-management"
+              },
+              {
+                "name": "Retirement Planning",
+                "href": "/services/retirement-planning"
+              },
+              {
+                "name": "Financial Advisory",
+                "href": "/services/investments-advisory"
+              },
+              {
+                "name": "Estate Planning",
+                "href": "/services/estate-legacy-planning"
+              },
+              {
+                "name": "Tax Planning",
+                "href": "/services/tax-planning"
+              },
+              {
+                "name": "Life Insurance",
+                "href": "/services/life-insurance"
+              }
+            ],
+            "contactTitle": "Contact Us",
+            "contactItems": [
+              {
+                "icon": "location",
+                "text": "450 Lexington Ave, New York, NY 10017, USA"
+              },
+              {
+                "icon": "email",
+                "text": "info@xyz.com",
+                "href": "mailto:info@xyz.com"
+              },
+              {
+                "icon": "phone",
+                "text": "+1 000-000-000",
+                "href": "tel:+1000000000"
+              }
+            ],
+            "copyrightText": "© 2026 Agrivita, All rights reserved.",
+            "poweredByPrefix": "Powered by",
+            "poweredByName": "Lestow",
+            "poweredByHref": "https://www.lestow.com/",
+            "backToTopLabel": "Back to top"
+          }
+        }
+      },
+      "PageBanner": {
+        "variants": {
+          "AgrivitaAboutBanner1": {
+            "title": "ABOUT US",
+            "homeLabel": "HOME",
+            "homeHref": "/",
+            "currentLabel": "ABOUT US",
+            "backgroundImage": "/about.webp",
+            "backgroundAlt": "About Agrivita banner background"
+          },
+          "AgrivitaTeamBanner1": {
+            "title": "OUR TEAM",
+            "homeLabel": "HOME",
+            "homeHref": "/",
+            "currentLabel": "OUR TEAM",
+            "backgroundImage": "/about.webp",
+            "backgroundAlt": "Our Team banner background"
+          },
+          "AgrivitaPartnerBanner1": {
+            "title": "BANKING PARTNERS",
+            "homeLabel": "HOME",
+            "homeHref": "/",
+            "currentLabel": "PARTNERS",
+            "backgroundImage": "/about.webp",
+            "backgroundAlt": "Banking Partners banner background"
+          },
+          "AgrivitaTestimonialsBanner1": {
+            "title": "TESTIMONIALS",
+            "homeLabel": "HOME",
+            "homeHref": "/",
+            "currentLabel": "TESTIMONIALS",
+            "backgroundImage": "/about.webp",
+            "backgroundAlt": "Testimonials banner background"
+          },
+          "AgrivitaServicesBanner1": {
+            "title": "OUR SERVICES",
+            "homeLabel": "HOME",
+            "homeHref": "/",
+            "currentLabel": "SERVICES",
+            "backgroundImage": "/about.webp",
+            "backgroundAlt": "Our Services banner background"
+          },
+          "AgrivitaServiceDetailBanner1": {
+            "title": "SERVICE DETAIL",
+            "homeLabel": "HOME",
+            "homeHref": "/",
+            "currentLabel": "SERVICE DETAIL",
+            "backgroundImage": "/service-1.webp",
+            "backgroundAlt": "Service Detail banner background"
+          },
+          "AgrivitaBlogsBanner1": {
+            "title": "OUR BLOGS",
+            "homeLabel": "HOME",
+            "homeHref": "/",
+            "currentLabel": "BLOG",
+            "backgroundImage": "/about.webp",
+            "backgroundAlt": "Our Blogs banner background"
+          },
+          "AgrivitaBlogDetailBanner1": {
+            "title": "BLOG DETAIL",
+            "homeLabel": "HOME",
+            "homeHref": "/",
+            "currentLabel": "BLOG DETAIL",
+            "backgroundImage": "/blog-1.webp",
+            "backgroundAlt": "Blog Detail banner background"
+          },
+          "AgrivitaContactBanner1": {
+            "title": "CONTACT US",
+            "homeLabel": "HOME",
+            "homeHref": "/",
+            "currentLabel": "CONTACT US",
+            "backgroundImage": "/about.webp",
+            "backgroundAlt": "Contact Us banner background"
+          },
+          "AgrivitaFAQBanner1": {
+            "title": "FREQUENTLY ASKED QUESTIONS",
+            "homeLabel": "HOME",
+            "homeHref": "/",
+            "currentLabel": "FAQ",
+            "backgroundImage": "/about.webp",
+            "backgroundAlt": "FAQ banner background"
+          }
+        }
+      },
+      "Team": {
+        "variants": {
+          "AgrivitaTeam1": {
+            "eyebrow": "OUR TEAM",
+            "titleLine1": "Experienced Professionals",
+            "titleHighlight": "Driving Your Financial Success",
+            "description": "Our team of seasoned investment advisors brings deep industry knowledge and a client-first approach to help you make smarter financial decisions for a secure future.",
+            "items": [
+              {
+                "slug": "rahul-mehta",
+                "name": "Rahul Mehta",
+                "role": "Founder & Chief Investment Officer",
+                "image": "/team-1.webp",
+                "imageAlt": "Rahul Mehta - Founder & Chief Investment Officer",
+                "href": "/team/rahul-mehta",
+                "details": {
+                  "firstName": "Rahul",
+                  "lastName": "Mehta",
+                  "designation": "FOUNDER & CHIEF INVESTMENT OFFICER",
+                  "paragraphs": [
+                    "Rahul Mehta is the Founder & Chief Investment Officer at NorthVale Capital, with over 15 years of experience in investment advisory, financial planning and wealth management. He is passionate about helping individuals, families and businesses achieve their financial goals through disciplined strategies, deep market insights and a client-first approach.",
+                    "Under his leadership, NorthVale Capital has grown into a trusted advisory firm known for its transparency, integrity and personalised financial solutions. Rahul combines industry expertise with a practical, long-term perspective to create strategies that protect wealth today and build opportunities for tomorrow."
+                  ],
+                  "downloadTitle": "Download Profile",
+                  "downloadSubtitle": "Get a quick overview of Rahul Mehta's profile.",
+                  "contact": {
+                    "email": "info@xyz.com",
+                    "emailHref": "mailto:info@xyz.com",
+                    "phone": "+1 000-000-000",
+                    "phoneHref": "tel:+1000000000",
+                    "location": "New York, NY, USA",
+                    "linkedin": "linkedin.com/in/rahulmehta",
+                    "linkedinHref": "https://www.linkedin.com/"
+                  },
+                  "followTitle": "Follow Me",
+                  "social": [
+                    { "name": "LinkedIn", "icon": "linkedin", "href": "https://www.linkedin.com/" },
+                    { "name": "X", "icon": "twitter", "href": "https://x.com/" },
+                    { "name": "Instagram", "icon": "instagram", "href": "https://www.instagram.com/" },
+                    { "name": "YouTube", "icon": "youtube", "href": "https://www.youtube.com/" }
+                  ],
+                  "expertiseTitle": "Areas of Expertise",
+                  "expertise": [
+                    {
+                      "icon": "chart",
+                      "title": "Wealth Management",
+                      "description": "Building and preserving long-term wealth."
+                    },
+                    {
+                      "icon": "pie",
+                      "title": "Financial Planning",
+                      "description": "Goal-based planning for a secure future."
+                    },
+                    {
+                      "icon": "coins",
+                      "title": "Portfolio Advisory",
+                      "description": "Diversified strategies for sustainable growth."
+                    },
+                    {
+                      "icon": "document",
+                      "title": "Estate Planning",
+                      "description": "Wealth transfer with confidence."
+                    }
+                  ],
+                  "educationTitle": "Education & Certifications",
+                  "education": [
+                    {
+                      "title": "MBA in Finance",
+                      "institution": "Indian Institute of Management (IIM)"
+                    },
+                    {
+                      "title": "Chartered Financial Analyst (CFA)",
+                      "institution": "CFA Institute, USA"
+                    },
+                    {
+                      "title": "Certified Financial Planner (CFP)",
+                      "institution": "Financial Planning Standards Board"
+                    },
+                    {
+                      "title": "Investment Management Certification",
+                      "institution": "Global Association of Risk Professionals (GARP)"
+                    }
+                  ]
+                }
+              },
+              {
+                "slug": "priya-sharma",
+                "name": "Priya Sharma",
+                "role": "Senior Investment Advisor",
+                "image": "/team-2.webp",
+                "imageAlt": "Priya Sharma - Senior Investment Advisor",
+                "href": "/team/priya-sharma",
+                "details": {
+                  "firstName": "Priya",
+                  "lastName": "Sharma",
+                  "designation": "SENIOR INVESTMENT ADVISOR",
+                  "paragraphs": [
+                    "Priya Sharma is a Senior Investment Advisor at NorthVale Capital, bringing over 12 years of experience in strategic asset allocation, retirement planning, and portfolio optimization. She works closely with families and professionals to build resilient wealth plans.",
+                    "Known for her analytical rigor and personalized guidance, Priya empowers clients to navigate market cycles with clarity and confidence while staying aligned with their long-term financial milestones."
+                  ],
+                  "downloadTitle": "Download Profile",
+                  "downloadSubtitle": "Get a quick overview of Priya Sharma's profile.",
+                  "contact": {
+                    "email": "info@xyz.com",
+                    "emailHref": "mailto:info@xyz.com",
+                    "phone": "+1 000-000-000",
+                    "phoneHref": "tel:+1000000000",
+                    "location": "New York, NY, USA",
+                    "linkedin": "linkedin.com/in/priyasharma",
+                    "linkedinHref": "https://www.linkedin.com/"
+                  },
+                  "followTitle": "Follow Me",
+                  "social": [
+                    { "name": "LinkedIn", "icon": "linkedin", "href": "https://www.linkedin.com/" },
+                    { "name": "X", "icon": "twitter", "href": "https://x.com/" },
+                    { "name": "Instagram", "icon": "instagram", "href": "https://www.instagram.com/" },
+                    { "name": "YouTube", "icon": "youtube", "href": "https://www.youtube.com/" }
+                  ],
+                  "expertiseTitle": "Areas of Expertise",
+                  "expertise": [
+                    {
+                      "icon": "chart",
+                      "title": "Wealth Management",
+                      "description": "Building and preserving long-term wealth."
+                    },
+                    {
+                      "icon": "pie",
+                      "title": "Retirement Planning",
+                      "description": "Goal-based planning for a secure future."
+                    },
+                    {
+                      "icon": "coins",
+                      "title": "Asset Allocation",
+                      "description": "Diversified strategies for sustainable growth."
+                    },
+                    {
+                      "icon": "document",
+                      "title": "Tax Optimization",
+                      "description": "Efficient structuring for long-term returns."
+                    }
+                  ],
+                  "educationTitle": "Education & Certifications",
+                  "education": [
+                    {
+                      "title": "MBA in Finance",
+                      "institution": "Indian Institute of Management (IIM)"
+                    },
+                    {
+                      "title": "Chartered Financial Analyst (CFA)",
+                      "institution": "CFA Institute, USA"
+                    },
+                    {
+                      "title": "Certified Financial Planner (CFP)",
+                      "institution": "Financial Planning Standards Board"
+                    },
+                    {
+                      "title": "Wealth Advisory Certification",
+                      "institution": "National Institute of Securities Markets"
+                    }
+                  ]
+                }
+              },
+              {
+                "slug": "amit-gupta",
+                "name": "Amit Gupta",
+                "role": "Portfolio Strategy Head",
+                "image": "/team-3.webp",
+                "imageAlt": "Amit Gupta - Portfolio Strategy Head",
+                "href": "/team/amit-gupta",
+                "details": {
+                  "firstName": "Amit",
+                  "lastName": "Gupta",
+                  "designation": "PORTFOLIO STRATEGY HEAD",
+                  "paragraphs": [
+                    "Amit Gupta serves as Portfolio Strategy Head at NorthVale Capital, specializing in multi-asset research, risk management, and quantitative portfolio construction for high-net-worth individuals and corporate clients.",
+                    "With a disciplined, research-driven methodology, Amit ensures every client portfolio balances growth potential with downside protection across changing economic environments."
+                  ],
+                  "downloadTitle": "Download Profile",
+                  "downloadSubtitle": "Get a quick overview of Amit Gupta's profile.",
+                  "contact": {
+                    "email": "info@xyz.com",
+                    "emailHref": "mailto:info@xyz.com",
+                    "phone": "+1 000-000-000",
+                    "phoneHref": "tel:+1000000000",
+                    "location": "New York, NY, USA",
+                    "linkedin": "linkedin.com/in/amitgupta",
+                    "linkedinHref": "https://www.linkedin.com/"
+                  },
+                  "followTitle": "Follow Me",
+                  "social": [
+                    { "name": "LinkedIn", "icon": "linkedin", "href": "https://www.linkedin.com/" },
+                    { "name": "X", "icon": "twitter", "href": "https://x.com/" },
+                    { "name": "Instagram", "icon": "instagram", "href": "https://www.instagram.com/" },
+                    { "name": "YouTube", "icon": "youtube", "href": "https://www.youtube.com/" }
+                  ],
+                  "expertiseTitle": "Areas of Expertise",
+                  "expertise": [
+                    {
+                      "icon": "chart",
+                      "title": "Portfolio Strategy",
+                      "description": "Data-driven multi-asset allocation models."
+                    },
+                    {
+                      "icon": "pie",
+                      "title": "Risk Management",
+                      "description": "Protecting capital across market cycles."
+                    },
+                    {
+                      "icon": "coins",
+                      "title": "Equity Research",
+                      "description": "Deep fundamental & macroeconomic analysis."
+                    },
+                    {
+                      "icon": "document",
+                      "title": "Legacy Structuring",
+                      "description": "Long-horizon wealth preservation."
+                    }
+                  ],
+                  "educationTitle": "Education & Certifications",
+                  "education": [
+                    {
+                      "title": "M.Sc. in Quantitative Finance",
+                      "institution": "London School of Economics"
+                    },
+                    {
+                      "title": "Chartered Financial Analyst (CFA)",
+                      "institution": "CFA Institute, USA"
+                    },
+                    {
+                      "title": "Financial Risk Manager (FRM)",
+                      "institution": "Global Association of Risk Professionals (GARP)"
+                    },
+                    {
+                      "title": "Certified Investment Strategist",
+                      "institution": "CISI, United Kingdom"
+                    }
+                  ]
+                }
+              },
+              {
+                "slug": "neha-kapoor",
+                "name": "Neha Kapoor",
+                "role": "Client Relationship Manager",
+                "image": "/team-4.webp",
+                "imageAlt": "Neha Kapoor - Client Relationship Manager",
+                "href": "/team/neha-kapoor",
+                "details": {
+                  "firstName": "Neha",
+                  "lastName": "Kapoor",
+                  "designation": "CLIENT RELATIONSHIP MANAGER",
+                  "paragraphs": [
+                    "Neha Kapoor is the Client Relationship Manager at NorthVale Capital, dedicated to delivering seamless onboarding, transparent communication, and ongoing portfolio reviews for our growing client community.",
+                    "Her empathetic, detail-oriented approach ensures every client receives timely support and a tailored advisory experience at every stage of their financial journey."
+                  ],
+                  "downloadTitle": "Download Profile",
+                  "downloadSubtitle": "Get a quick overview of Neha Kapoor's profile.",
+                  "contact": {
+                    "email": "info@xyz.com",
+                    "emailHref": "mailto:info@xyz.com",
+                    "phone": "+1 000-000-000",
+                    "phoneHref": "tel:+1000000000",
+                    "location": "New York, NY, USA",
+                    "linkedin": "linkedin.com/in/nehakapoor",
+                    "linkedinHref": "https://www.linkedin.com/"
+                  },
+                  "followTitle": "Follow Me",
+                  "social": [
+                    { "name": "LinkedIn", "icon": "linkedin", "href": "https://www.linkedin.com/" },
+                    { "name": "X", "icon": "twitter", "href": "https://x.com/" },
+                    { "name": "Instagram", "icon": "instagram", "href": "https://www.instagram.com/" },
+                    { "name": "YouTube", "icon": "youtube", "href": "https://www.youtube.com/" }
+                  ],
+                  "expertiseTitle": "Areas of Expertise",
+                  "expertise": [
+                    {
+                      "icon": "chart",
+                      "title": "Client Advisory",
+                      "description": "Personalized guidance and regular reviews."
+                    },
+                    {
+                      "icon": "pie",
+                      "title": "Financial Planning",
+                      "description": "Goal-based planning for a secure future."
+                    },
+                    {
+                      "icon": "coins",
+                      "title": "Wealth Onboarding",
+                      "description": "Seamless portfolio setup and reporting."
+                    },
+                    {
+                      "icon": "document",
+                      "title": "Estate Coordination",
+                      "description": "Structured family wealth continuity."
+                    }
+                  ],
+                  "educationTitle": "Education & Certifications",
+                  "education": [
+                    {
+                      "title": "MBA in Wealth Management",
+                      "institution": "Narsee Monjee Institute (NMIMS)"
+                    },
+                    {
+                      "title": "Certified Financial Planner (CFP)",
+                      "institution": "Financial Planning Standards Board"
+                    },
+                    {
+                      "title": "Private Wealth Advisory Certificate",
+                      "institution": "Indian Institute of Banking & Finance"
+                    },
+                    {
+                      "title": "Client Excellence Accreditation",
+                      "institution": "Financial Advisory Council"
+                    }
+                  ]
+                }
+              },
+              {
+                "slug": "rahul-mehta",
+                "name": "Rahul Mehta",
+                "role": "Founder & Chief Investment Officer",
+                "image": "/team-1.webp",
+                "imageAlt": "Rahul Mehta - Founder & Chief Investment Officer",
+                "href": "/team/rahul-mehta",
+                "details": {
+                  "firstName": "Rahul",
+                  "lastName": "Mehta",
+                  "designation": "FOUNDER & CHIEF INVESTMENT OFFICER",
+                  "paragraphs": [
+                    "Rahul Mehta is the Founder & Chief Investment Officer at NorthVale Capital, with over 15 years of experience in investment advisory, financial planning and wealth management. He is passionate about helping individuals, families and businesses achieve their financial goals through disciplined strategies, deep market insights and a client-first approach.",
+                    "Under his leadership, NorthVale Capital has grown into a trusted advisory firm known for its transparency, integrity and personalised financial solutions. Rahul combines industry expertise with a practical, long-term perspective to create strategies that protect wealth today and build opportunities for tomorrow."
+                  ],
+                  "downloadTitle": "Download Profile",
+                  "downloadSubtitle": "Get a quick overview of Rahul Mehta's profile.",
+                  "contact": {
+                    "email": "info@xyz.com",
+                    "emailHref": "mailto:info@xyz.com",
+                    "phone": "+1 000-000-000",
+                    "phoneHref": "tel:+1000000000",
+                    "location": "New York, NY, USA",
+                    "linkedin": "linkedin.com/in/rahulmehta",
+                    "linkedinHref": "https://www.linkedin.com/"
+                  },
+                  "followTitle": "Follow Me",
+                  "social": [
+                    { "name": "LinkedIn", "icon": "linkedin", "href": "https://www.linkedin.com/" },
+                    { "name": "X", "icon": "twitter", "href": "https://x.com/" },
+                    { "name": "Instagram", "icon": "instagram", "href": "https://www.instagram.com/" },
+                    { "name": "YouTube", "icon": "youtube", "href": "https://www.youtube.com/" }
+                  ],
+                  "expertiseTitle": "Areas of Expertise",
+                  "expertise": [
+                    {
+                      "icon": "chart",
+                      "title": "Wealth Management",
+                      "description": "Building and preserving long-term wealth."
+                    },
+                    {
+                      "icon": "pie",
+                      "title": "Financial Planning",
+                      "description": "Goal-based planning for a secure future."
+                    },
+                    {
+                      "icon": "coins",
+                      "title": "Portfolio Advisory",
+                      "description": "Diversified strategies for sustainable growth."
+                    },
+                    {
+                      "icon": "document",
+                      "title": "Estate Planning",
+                      "description": "Wealth transfer with confidence."
+                    }
+                  ],
+                  "educationTitle": "Education & Certifications",
+                  "education": [
+                    {
+                      "title": "MBA in Finance",
+                      "institution": "Indian Institute of Management (IIM)"
+                    },
+                    {
+                      "title": "Chartered Financial Analyst (CFA)",
+                      "institution": "CFA Institute, USA"
+                    },
+                    {
+                      "title": "Certified Financial Planner (CFP)",
+                      "institution": "Financial Planning Standards Board"
+                    },
+                    {
+                      "title": "Investment Management Certification",
+                      "institution": "Global Association of Risk Professionals (GARP)"
+                    }
+                  ]
+                }
+              },
+              {
+                "slug": "priya-sharma",
+                "name": "Priya Sharma",
+                "role": "Senior Investment Advisor",
+                "image": "/team-2.webp",
+                "imageAlt": "Priya Sharma - Senior Investment Advisor",
+                "href": "/team/priya-sharma",
+                "details": {
+                  "firstName": "Priya",
+                  "lastName": "Sharma",
+                  "designation": "SENIOR INVESTMENT ADVISOR",
+                  "paragraphs": [
+                    "Priya Sharma is a Senior Investment Advisor at NorthVale Capital, bringing over 12 years of experience in strategic asset allocation, retirement planning, and portfolio optimization. She works closely with families and professionals to build resilient wealth plans.",
+                    "Known for her analytical rigor and personalized guidance, Priya empowers clients to navigate market cycles with clarity and confidence while staying aligned with their long-term financial milestones."
+                  ],
+                  "downloadTitle": "Download Profile",
+                  "downloadSubtitle": "Get a quick overview of Priya Sharma's profile.",
+                  "contact": {
+                    "email": "info@xyz.com",
+                    "emailHref": "mailto:info@xyz.com",
+                    "phone": "+1 000-000-000",
+                    "phoneHref": "tel:+1000000000",
+                    "location": "New York, NY, USA",
+                    "linkedin": "linkedin.com/in/priyasharma",
+                    "linkedinHref": "https://www.linkedin.com/"
+                  },
+                  "followTitle": "Follow Me",
+                  "social": [
+                    { "name": "LinkedIn", "icon": "linkedin", "href": "https://www.linkedin.com/" },
+                    { "name": "X", "icon": "twitter", "href": "https://x.com/" },
+                    { "name": "Instagram", "icon": "instagram", "href": "https://www.instagram.com/" },
+                    { "name": "YouTube", "icon": "youtube", "href": "https://www.youtube.com/" }
+                  ],
+                  "expertiseTitle": "Areas of Expertise",
+                  "expertise": [
+                    {
+                      "icon": "chart",
+                      "title": "Wealth Management",
+                      "description": "Building and preserving long-term wealth."
+                    },
+                    {
+                      "icon": "pie",
+                      "title": "Retirement Planning",
+                      "description": "Goal-based planning for a secure future."
+                    },
+                    {
+                      "icon": "coins",
+                      "title": "Asset Allocation",
+                      "description": "Diversified strategies for sustainable growth."
+                    },
+                    {
+                      "icon": "document",
+                      "title": "Tax Optimization",
+                      "description": "Efficient structuring for long-term returns."
+                    }
+                  ],
+                  "educationTitle": "Education & Certifications",
+                  "education": [
+                    {
+                      "title": "MBA in Finance",
+                      "institution": "Indian Institute of Management (IIM)"
+                    },
+                    {
+                      "title": "Chartered Financial Analyst (CFA)",
+                      "institution": "CFA Institute, USA"
+                    },
+                    {
+                      "title": "Certified Financial Planner (CFP)",
+                      "institution": "Financial Planning Standards Board"
+                    },
+                    {
+                      "title": "Wealth Advisory Certification",
+                      "institution": "National Institute of Securities Markets"
+                    }
+                  ]
+                }
+              },
+              {
+                "slug": "amit-gupta",
+                "name": "Amit Gupta",
+                "role": "Portfolio Strategy Head",
+                "image": "/team-3.webp",
+                "imageAlt": "Amit Gupta - Portfolio Strategy Head",
+                "href": "/team/amit-gupta",
+                "details": {
+                  "firstName": "Amit",
+                  "lastName": "Gupta",
+                  "designation": "PORTFOLIO STRATEGY HEAD",
+                  "paragraphs": [
+                    "Amit Gupta serves as Portfolio Strategy Head at NorthVale Capital, specializing in multi-asset research, risk management, and quantitative portfolio construction for high-net-worth individuals and corporate clients.",
+                    "With a disciplined, research-driven methodology, Amit ensures every client portfolio balances growth potential with downside protection across changing economic environments."
+                  ],
+                  "downloadTitle": "Download Profile",
+                  "downloadSubtitle": "Get a quick overview of Amit Gupta's profile.",
+                  "contact": {
+                    "email": "info@xyz.com",
+                    "emailHref": "mailto:info@xyz.com",
+                    "phone": "+1 000-000-000",
+                    "phoneHref": "tel:+1000000000",
+                    "location": "New York, NY, USA",
+                    "linkedin": "linkedin.com/in/amitgupta",
+                    "linkedinHref": "https://www.linkedin.com/"
+                  },
+                  "followTitle": "Follow Me",
+                  "social": [
+                    { "name": "LinkedIn", "icon": "linkedin", "href": "https://www.linkedin.com/" },
+                    { "name": "X", "icon": "twitter", "href": "https://x.com/" },
+                    { "name": "Instagram", "icon": "instagram", "href": "https://www.instagram.com/" },
+                    { "name": "YouTube", "icon": "youtube", "href": "https://www.youtube.com/" }
+                  ],
+                  "expertiseTitle": "Areas of Expertise",
+                  "expertise": [
+                    {
+                      "icon": "chart",
+                      "title": "Portfolio Strategy",
+                      "description": "Data-driven multi-asset allocation models."
+                    },
+                    {
+                      "icon": "pie",
+                      "title": "Risk Management",
+                      "description": "Protecting capital across market cycles."
+                    },
+                    {
+                      "icon": "coins",
+                      "title": "Equity Research",
+                      "description": "Deep fundamental & macroeconomic analysis."
+                    },
+                    {
+                      "icon": "document",
+                      "title": "Legacy Structuring",
+                      "description": "Long-horizon wealth preservation."
+                    }
+                  ],
+                  "educationTitle": "Education & Certifications",
+                  "education": [
+                    {
+                      "title": "M.Sc. in Quantitative Finance",
+                      "institution": "London School of Economics"
+                    },
+                    {
+                      "title": "Chartered Financial Analyst (CFA)",
+                      "institution": "CFA Institute, USA"
+                    },
+                    {
+                      "title": "Financial Risk Manager (FRM)",
+                      "institution": "Global Association of Risk Professionals (GARP)"
+                    },
+                    {
+                      "title": "Certified Investment Strategist",
+                      "institution": "CISI, United Kingdom"
+                    }
+                  ]
+                }
+              },
+              {
+                "slug": "neha-kapoor",
+                "name": "Neha Kapoor",
+                "role": "Client Relationship Manager",
+                "image": "/team-4.webp",
+                "imageAlt": "Neha Kapoor - Client Relationship Manager",
+                "href": "/team/neha-kapoor",
+                "details": {
+                  "firstName": "Neha",
+                  "lastName": "Kapoor",
+                  "designation": "CLIENT RELATIONSHIP MANAGER",
+                  "paragraphs": [
+                    "Neha Kapoor is the Client Relationship Manager at NorthVale Capital, dedicated to delivering seamless onboarding, transparent communication, and ongoing portfolio reviews for our growing client community.",
+                    "Her empathetic, detail-oriented approach ensures every client receives timely support and a tailored advisory experience at every stage of their financial journey."
+                  ],
+                  "downloadTitle": "Download Profile",
+                  "downloadSubtitle": "Get a quick overview of Neha Kapoor's profile.",
+                  "contact": {
+                    "email": "info@xyz.com",
+                    "emailHref": "mailto:info@xyz.com",
+                    "phone": "+1 000-000-000",
+                    "phoneHref": "tel:+1000000000",
+                    "location": "New York, NY, USA",
+                    "linkedin": "linkedin.com/in/nehakapoor",
+                    "linkedinHref": "https://www.linkedin.com/"
+                  },
+                  "followTitle": "Follow Me",
+                  "social": [
+                    { "name": "LinkedIn", "icon": "linkedin", "href": "https://www.linkedin.com/" },
+                    { "name": "X", "icon": "twitter", "href": "https://x.com/" },
+                    { "name": "Instagram", "icon": "instagram", "href": "https://www.instagram.com/" },
+                    { "name": "YouTube", "icon": "youtube", "href": "https://www.youtube.com/" }
+                  ],
+                  "expertiseTitle": "Areas of Expertise",
+                  "expertise": [
+                    {
+                      "icon": "chart",
+                      "title": "Client Advisory",
+                      "description": "Personalized guidance and regular reviews."
+                    },
+                    {
+                      "icon": "pie",
+                      "title": "Financial Planning",
+                      "description": "Goal-based planning for a secure future."
+                    },
+                    {
+                      "icon": "coins",
+                      "title": "Wealth Onboarding",
+                      "description": "Seamless portfolio setup and reporting."
+                    },
+                    {
+                      "icon": "document",
+                      "title": "Estate Coordination",
+                      "description": "Structured family wealth continuity."
+                    }
+                  ],
+                  "educationTitle": "Education & Certifications",
+                  "education": [
+                    {
+                      "title": "MBA in Wealth Management",
+                      "institution": "Narsee Monjee Institute (NMIMS)"
+                    },
+                    {
+                      "title": "Certified Financial Planner (CFP)",
+                      "institution": "Financial Planning Standards Board"
+                    },
+                    {
+                      "title": "Private Wealth Advisory Certificate",
+                      "institution": "Indian Institute of Banking & Finance"
+                    },
+                    {
+                      "title": "Client Excellence Accreditation",
+                      "institution": "Financial Advisory Council"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      },
+      "Partners": {
+        "variants": {
+          "AgrivitaPartners1": {
+            "eyebrow": "BANKING PARTNERS",
+            "titleLine1": "Trusted Banking Partners",
+            "titleHighlight": "for Your Financial Growth",
+            "description": "We collaborate with leading banks and financial institutions to provide our clients with reliable investment solutions, seamless transactions and long-term financial support.",
+            "items": [
+              {
+                "name": "HDFC Bank",
+                "image": "/partner (1).webp",
+                "imageAlt": "HDFC Bank logo"
+              },
+              {
+                "name": "ICICI Bank",
+                "image": "/partner (2).webp",
+                "imageAlt": "ICICI Bank logo"
+              },
+              {
+                "name": "SBI",
+                "image": "/partner (3).webp",
+                "imageAlt": "State Bank of India logo"
+              },
+              {
+                "name": "Axis Bank",
+                "image": "/partner (4).webp",
+                "imageAlt": "Axis Bank logo"
+              },
+              {
+                "name": "Kotak Mahindra Bank",
+                "image": "/partner (5).webp",
+                "imageAlt": "Kotak Mahindra Bank logo"
+              },
+              {
+                "name": "IndusInd Bank",
+                "image": "/partner (6).webp",
+                "imageAlt": "IndusInd Bank logo"
+              },
+              {
+                "name": "Yes Bank",
+                "image": "/partner (7).webp",
+                "imageAlt": "Yes Bank logo"
+              },
+              {
+                "name": "Standard Chartered",
+                "image": "/partner (8).webp",
+                "imageAlt": "Standard Chartered logo"
+              }
+            ]
+          }
+        }
+      },
+      "TestimonialsPage": {
+        "variants": {
+          "AgrivitaTestimonialsPage1": {
+            "eyebrow": "TESTIMONIALS",
+            "titleLine1": "What Our Clients Say",
+            "titleHighlight": "About NorthVale Capital",
+            "description": "Our clients' trust and satisfaction drive everything we do. Here's what individuals, families and businesses say about their experience with NorthVale Capital.",
+            "items": [
+              {
+                "name": "Rahul Mehta",
+                "role": "Business Owner",
+                "quote": "\"NorthVale Capital has been instrumental in helping me build a well-diversified portfolio. Their advisory team is knowledgeable, transparent and truly client-focused.\"",
+                "image": "/review-1.webp",
+                "imageAlt": "Rahul Mehta portrait",
+                "rating": 5
+              },
+              {
+                "name": "Priya Sharma",
+                "role": "Working Professional",
+                "quote": "\"Their personalized approach and professional guidance gave me the confidence to plan for my family's financial future. Highly recommended!\"",
+                "image": "/review-2.webp",
+                "imageAlt": "Priya Sharma portrait",
+                "rating": 5
+              },
+              {
+                "name": "Amit Gupta",
+                "role": "Entrepreneur",
+                "quote": "\"A trusted partner for long-term investment planning, NorthVale Capital delivers real value with clear advice and strong support.\"",
+                "image": "/review-3.webp",
+                "imageAlt": "Amit Gupta portrait",
+                "rating": 5
+              },
+              {
+                "name": "Rafael Mendes",
+                "role": "Financial Professional",
+                "quote": "\"I've been a client of NorthVale Capital for over 5 years. Their advice and personalized approach have helped me achieve my financial goals.\"",
+                "image": "/review-1.webp",
+                "imageAlt": "Rafael Mendes portrait",
+                "rating": 5
+              },
+              {
+                "name": "Neha Kapoor",
+                "role": "Corporate Executive",
+                "quote": "\"Their disciplined wealth strategy and transparent reporting have made managing our family investments effortless and rewarding.\"",
+                "image": "/review-2.webp",
+                "imageAlt": "Neha Kapoor portrait",
+                "rating": 5
+              },
+              {
+                "name": "Amit Kapoor",
+                "role": "Business Owner",
+                "quote": "\"The expertise and commitment of NorthVale Capital are outstanding. Their guidance has helped me grow my wealth with confidence.\"",
+                "image": "/review-3.webp",
+                "imageAlt": "Amit Kapoor portrait",
+                "rating": 5
+              }
+            ]
+          }
+        }
+      },
+      "ServicesPage": {
+        "variants": {
+          "AgrivitaServicesPage1": {
+            "eyebrow": "OUR SERVICES",
+            "titleLine1": "Smart Strategies",
+            "titleHighlight": "for a Secure Future",
+            "description": "At NorthVista Capital, we offer a comprehensive range of investment and strategic services designed to help you grow, protect, and manage your wealth with confidence.",
+            "buttonText": "Contact Us",
+            "buttonHref": "/contact",
+            "sidebar": {
+              "servicesListTitle": "Our Services",
+              "ctaEyebrow": "HAVE ANY QUESTIONS?",
+              "ctaTitle": "Let's Discuss Your Financial Goals",
+              "ctaDescription": "Connect with our experts and get personalised guidance for your financial journey.",
+              "ctaButtonText": "Get a Free Consultation",
+              "ctaButtonHref": "/contact",
+              "assistanceTitle": "Need Assistance?",
+              "assistanceItems": [
+                {
+                  "icon": "phone",
+                  "title": "+1 000-000-000",
+                  "subtitle": "Mon - Sat : 9:00 AM - 6:00 PM",
+                  "href": "tel:+1000000000"
+                },
+                {
+                  "icon": "email",
+                  "title": "info@xyz.com",
+                  "subtitle": "We reply within 24 hours",
+                  "href": "mailto:info@xyz.com"
+                },
+                {
+                  "icon": "location",
+                  "title": "New York, NY, USA",
+                  "subtitle": "Meet us at our office"
+                }
+              ]
+            },
+            "items": [
+              {
+                "slug": "wealth-management",
+                "title": "Wealth Management",
+                "description": "Personalized strategies to help you grow and preserve your wealth for the long term.",
+                "image": "/service-1.webp",
+                "imageAlt": "Wealth Management with rising coin stacks",
+                "buttonText": "Learn More",
+                "href": "/services/wealth-management",
+                "details": {
+                  "overviewEyebrow": "OVERVIEW",
+                  "overviewTitleLine1": "Strategic Wealth Management",
+                  "overviewTitleHighlight": "for a Brighter Tomorrow",
+                  "paragraphs": [
+                    "Our Wealth Management service is designed to help you grow, preserve, and transfer your wealth with confidence. At NorthVale Capital, we take a personalised approach to understand your financial goals, risk appetite, and time horizon, and then create tailored strategies to build long-term financial security.",
+                    "Whether you are planning for retirement, funding your child's education, or looking to create generational wealth, our experienced advisors provide expert guidance and comprehensive solutions to help you make informed decisions."
+                  ],
+                  "benefitsEyebrow": "KEY BENEFITS",
+                  "benefits": [
+                    {
+                      "icon": "chart",
+                      "title": "Personalised Strategies",
+                      "description": "Investment plans tailored to your unique goals."
+                    },
+                    {
+                      "icon": "shield",
+                      "title": "Risk Management",
+                      "description": "Diversify and protect your wealth with expert guidance."
+                    },
+                    {
+                      "icon": "users",
+                      "title": "Long-Term Growth",
+                      "description": "Build sustainable wealth for future generations."
+                    },
+                    {
+                      "icon": "document",
+                      "title": "Expert Advisory",
+                      "description": "Access to seasoned professionals with deep market insights."
+                    }
+                  ]
+                }
+              },
+              {
+                "slug": "retirement-planning",
+                "title": "Retirement Planning",
+                "description": "Plan today for a financially independent tomorrow with customized retirement solutions.",
+                "image": "/service-2.webp",
+                "imageAlt": "Retirement Planning coin jar with growing plant",
+                "buttonText": "Learn More",
+                "href": "/services/retirement-planning",
+                "details": {
+                  "overviewEyebrow": "OVERVIEW",
+                  "overviewTitleLine1": "Confident Retirement Planning",
+                  "overviewTitleHighlight": "for a Brighter Tomorrow",
+                  "paragraphs": [
+                    "Our Retirement Planning service helps you build a dependable income stream so you can enjoy complete financial independence after your working years. At NorthVale Capital, we project your future lifestyle needs, inflation impact, and healthcare reserves to structure a resilient retirement corpus.",
+                    "From systematic accumulation during your peak earning years to tax-efficient withdrawal strategies in retirement, our advisors ensure every milestone is carefully planned and regularly reviewed."
+                  ],
+                  "benefitsEyebrow": "KEY BENEFITS",
+                  "benefits": [
+                    {
+                      "icon": "chart",
+                      "title": "Income Sustainability",
+                      "description": "Structured cash flows designed to last throughout retirement."
+                    },
+                    {
+                      "icon": "shield",
+                      "title": "Inflation Protection",
+                      "description": "Growth allocations that preserve your purchasing power."
+                    },
+                    {
+                      "icon": "users",
+                      "title": "Family Security",
+                      "description": "Ensure your spouse and dependents remain protected."
+                    },
+                    {
+                      "icon": "document",
+                      "title": "Tax-Smart Withdrawals",
+                      "description": "Minimize tax drag across pension and investment accounts."
+                    }
+                  ]
+                }
+              },
+              {
+                "slug": "investments-advisory",
+                "title": "Investments Advisory",
+                "description": "Expert guidance to help you make informed investment decisions aligned with your goals.",
+                "image": "/service-3.webp",
+                "imageAlt": "Investments Advisory financial chart analysis",
+                "buttonText": "Learn More",
+                "href": "/services/investments-advisory",
+                "details": {
+                  "overviewEyebrow": "OVERVIEW",
+                  "overviewTitleLine1": "Disciplined Investments Advisory",
+                  "overviewTitleHighlight": "for a Brighter Tomorrow",
+                  "paragraphs": [
+                    "Our Investments Advisory service delivers institutional-grade research and objective portfolio recommendations tailored to your risk profile. At NorthVale Capital, we evaluate equities, fixed income, and alternative opportunities to capture consistent risk-adjusted returns.",
+                    "With transparent reporting and proactive market monitoring, we help you avoid emotional decisions and stay committed to a disciplined investment framework."
+                  ],
+                  "benefitsEyebrow": "KEY BENEFITS",
+                  "benefits": [
+                    {
+                      "icon": "chart",
+                      "title": "Research-Backed Picks",
+                      "description": "Rigorous fundamental and macroeconomic selection."
+                    },
+                    {
+                      "icon": "shield",
+                      "title": "Downside Protection",
+                      "description": "Balanced diversification across uncorrelated asset classes."
+                    },
+                    {
+                      "icon": "users",
+                      "title": "Dedicated Advisors",
+                      "description": "One-on-one portfolio reviews whenever markets shift."
+                    },
+                    {
+                      "icon": "document",
+                      "title": "Clear Reporting",
+                      "description": "Transparent performance tracking and fee clarity."
+                    }
+                  ]
+                }
+              },
+              {
+                "slug": "estate-legacy-planning",
+                "title": "Estate & Legacy Planning",
+                "description": "Protect your assets and create a lasting legacy for your loved ones.",
+                "image": "/service-4.webp",
+                "imageAlt": "Estate and Legacy Planning with model house and coins",
+                "buttonText": "Learn More",
+                "href": "/services/estate-legacy-planning",
+                "details": {
+                  "overviewEyebrow": "OVERVIEW",
+                  "overviewTitleLine1": "Thoughtful Estate & Legacy",
+                  "overviewTitleHighlight": "for a Brighter Tomorrow",
+                  "paragraphs": [
+                    "Our Estate & Legacy Planning service ensures your hard-earned wealth transitions smoothly to the people and causes you care about most. At NorthVale Capital, we coordinate trusts, wills, and succession structures with clarity and discretion.",
+                    "By aligning legal, tax, and family governance considerations early, we help you prevent disputes, minimize estate erosion, and preserve your family's values across generations."
+                  ],
+                  "benefitsEyebrow": "KEY BENEFITS",
+                  "benefits": [
+                    {
+                      "icon": "chart",
+                      "title": "Smooth Wealth Transfer",
+                      "description": "Structured succession plans for family peace of mind."
+                    },
+                    {
+                      "icon": "shield",
+                      "title": "Asset Protection",
+                      "description": "Safeguard family holdings against unforeseen liabilities."
+                    },
+                    {
+                      "icon": "users",
+                      "title": "Multi-Generational Focus",
+                      "description": "Align family governance with long-term stewardship."
+                    },
+                    {
+                      "icon": "document",
+                      "title": "Trust & Will Coordination",
+                      "description": "Seamless execution alongside legal and tax specialists."
+                    }
+                  ]
+                }
+              },
+              {
+                "slug": "tax-planning",
+                "title": "Tax Planning & Structuring",
+                "description": "Optimize post-tax returns through compliant, forward-looking tax efficiency strategies.",
+                "image": "/blog-1.webp",
+                "imageAlt": "Tax Planning and Structuring coin stacks",
+                "buttonText": "Learn More",
+                "href": "/services/tax-planning",
+                "details": {
+                  "overviewEyebrow": "OVERVIEW",
+                  "overviewTitleLine1": "Proactive Tax Planning",
+                  "overviewTitleHighlight": "for a Brighter Tomorrow",
+                  "paragraphs": [
+                    "Our Tax Planning & Structuring service focuses on maximizing what you keep after taxes. At NorthVale Capital, we review your income sources, capital gains, and investment wrappers to identify legitimate, year-round tax efficiencies.",
+                    "Rather than waiting until filing season, we integrate tax-loss harvesting, asset location, and deduction structuring directly into your ongoing wealth plan."
+                  ],
+                  "benefitsEyebrow": "KEY BENEFITS",
+                  "benefits": [
+                    {
+                      "icon": "chart",
+                      "title": "Higher Net Returns",
+                      "description": "Reduce unnecessary tax leakage across your portfolio."
+                    },
+                    {
+                      "icon": "shield",
+                      "title": "Full Compliance",
+                      "description": "Strategies built strictly within current regulations."
+                    },
+                    {
+                      "icon": "users",
+                      "title": "Business & Personal Alignment",
+                      "description": "Coordinated planning for founders and executives."
+                    },
+                    {
+                      "icon": "document",
+                      "title": "Year-Round Reviews",
+                      "description": "Timely adjustments ahead of fiscal year-end."
+                    }
+                  ]
+                }
+              },
+              {
+                "slug": "life-insurance",
+                "title": "Risk & Insurance Advisory",
+                "description": "Safeguard your family and business against unforeseen financial risks with tailored cover.",
+                "image": "/blog-2.webp",
+                "imageAlt": "Risk and Insurance Advisory protection plan",
+                "buttonText": "Learn More",
+                "href": "/services/life-insurance",
+                "details": {
+                  "overviewEyebrow": "OVERVIEW",
+                  "overviewTitleLine1": "Comprehensive Risk & Insurance",
+                  "overviewTitleHighlight": "for a Brighter Tomorrow",
+                  "paragraphs": [
+                    "Our Risk & Insurance Advisory service protects your financial plan against life's unexpected disruptions. At NorthVale Capital, we audit existing coverage gaps and recommend right-sized life, health, and liability protection.",
+                    "With unbiased comparisons across leading insurers, we ensure your family's lifestyle, business continuity, and long-term investments remain insulated from sudden shocks."
+                  ],
+                  "benefitsEyebrow": "KEY BENEFITS",
+                  "benefits": [
+                    {
+                      "icon": "chart",
+                      "title": "Coverage Gap Audit",
+                      "description": "Clear assessment of your true protection requirements."
+                    },
+                    {
+                      "icon": "shield",
+                      "title": "Family Income Shield",
+                      "description": "Dependable safety nets for dependents and key earners."
+                    },
+                    {
+                      "icon": "users",
+                      "title": "Key-Person Protection",
+                      "description": "Continuity cover tailored for business owners."
+                    },
+                    {
+                      "icon": "document",
+                      "title": "Unbiased Selection",
+                      "description": "Objective policy evaluation without hidden agendas."
+                    }
+                  ]
+                }
+              },
+              {
+                "slug": "portfolio-rebalancing",
+                "title": "Portfolio Rebalancing",
+                "description": "Continuous monitoring and disciplined asset rebalancing to keep your portfolio on track.",
+                "image": "/blog-3.webp",
+                "imageAlt": "Portfolio Rebalancing savings and allocation",
+                "buttonText": "Learn More",
+                "href": "/services/portfolio-rebalancing",
+                "details": {
+                  "overviewEyebrow": "OVERVIEW",
+                  "overviewTitleLine1": "Disciplined Portfolio Rebalancing",
+                  "overviewTitleHighlight": "for a Brighter Tomorrow",
+                  "paragraphs": [
+                    "Our Portfolio Rebalancing service keeps your asset allocation aligned with your target risk profile as markets move. At NorthVale Capital, we systematically trim overweight positions and redeploy into undervalued opportunities.",
+                    "This disciplined approach prevents unintended risk drift and captures long-term compounding benefits without requiring constant manual oversight from you."
+                  ],
+                  "benefitsEyebrow": "KEY BENEFITS",
+                  "benefits": [
+                    {
+                      "icon": "chart",
+                      "title": "Target Risk Alignment",
+                      "description": "Prevent market rallies from skewing your risk exposure."
+                    },
+                    {
+                      "icon": "shield",
+                      "title": "Volatility Control",
+                      "description": "Smooth out portfolio drawdowns during market swings."
+                    },
+                    {
+                      "icon": "users",
+                      "title": "Automated Discipline",
+                      "description": "Rules-based rebalancing free from emotional bias."
+                    },
+                    {
+                      "icon": "document",
+                      "title": "Quarterly Checkups",
+                      "description": "Clear rebalancing summaries and allocation reports."
+                    }
+                  ]
+                }
+              },
+              {
+                "slug": "corporate-treasury",
+                "title": "Corporate Treasury Solutions",
+                "description": "Institutional liquidity management and yield optimization designed for growing enterprises.",
+                "image": "/blog-4.webp",
+                "imageAlt": "Corporate Treasury Solutions financial charts",
+                "buttonText": "Learn More",
+                "href": "/services/corporate-treasury",
+                "details": {
+                  "overviewEyebrow": "OVERVIEW",
+                  "overviewTitleLine1": "Smart Corporate Treasury",
+                  "overviewTitleHighlight": "for a Brighter Tomorrow",
+                  "paragraphs": [
+                    "Our Corporate Treasury Solutions help businesses put idle cash reserves to work safely while preserving daily operational liquidity. At NorthVale Capital, we design custom treasury policies aligned with your working capital cycles.",
+                    "From short-duration fixed-income ladders to institutional cash management, we help finance teams enhance yield without compromising capital safety or access."
+                  ],
+                  "benefitsEyebrow": "KEY BENEFITS",
+                  "benefits": [
+                    {
+                      "icon": "chart",
+                      "title": "Enhanced Cash Yield",
+                      "description": "Earn competitive returns on surplus corporate reserves."
+                    },
+                    {
+                      "icon": "shield",
+                      "title": "Capital Preservation",
+                      "description": "High-grade instruments selected for safety and liquidity."
+                    },
+                    {
+                      "icon": "users",
+                      "title": "CFO-Ready Governance",
+                      "description": "Custom investment policies aligned with board mandates."
+                    },
+                    {
+                      "icon": "document",
+                      "title": "Liquidity Matching",
+                      "description": "Staggered maturities tailored to cash-flow schedules."
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      },
+      "BlogsPage": {
+        "variants": {
+          "AgrivitaBlogsPage1": {
+            "eyebrow": "OUR BLOGS",
+            "titleLine1": "Insights to Help You",
+            "titleLine2Prefix": "Make ",
+            "titleHighlight": "Smarter Financial",
+            "buttonText": "Contact Us",
+            "buttonHref": "/contact",
+            "items": [
+              {
+                "slug": "smart-investment-strategies",
+                "day": "12",
+                "monthYear": "Nov 2024",
+                "category": "INVESTMENT",
+                "title": "5 Smart Investment Strategies for Long-Term Wealth",
+                "description": "Discover practical investment strategies that can help you build and grow your wealth over time with confidence.",
+                "image": "/blog-1.webp",
+                "imageAlt": "Growing plants on stacks of coins",
+                "buttonText": "Read More",
+                "href": "/blog/smart-investment-strategies",
+                "details": {
+                  "fullDate": "12 Apr 2026",
+                  "author": "By Admin",
+                  "categoryLabel": "Investment Strategies",
+                  "readTime": "6 Min Read",
+                  "titleLine1": "5 Smart Investment Strategies",
+                  "titleHighlight": "for Long-Term Wealth",
+                  "intro": "Building long-term wealth is not about quick wins, but about making informed decisions, staying consistent, and following a strategy that aligns with your financial goals. Whether you are just starting your investment journey or looking to refine your portfolio, a well-planned approach can help you grow and protect your wealth over time. In this article, we share five smart investment strategies that can set you on the path to financial success.",
+                  "points": [
+                    {
+                      "number": "01",
+                      "title": "Start Early and Stay Consistent",
+                      "description": "Time is one of the most powerful tools when it comes to investing. The earlier you start, the more time your money has to grow through the power of compounding. Even small, regular investments can make a significant difference over the long term. Consistency helps you ride out market fluctuations and stay focused on your goals."
+                    },
+                    {
+                      "number": "02",
+                      "title": "Diversify Your Portfolio",
+                      "description": "A diversified portfolio reduces risk and helps you take advantage of different growth opportunities. By spreading your investments across asset classes such as equities, bonds, mutual funds, and real estate, you can balance potential returns with stability and protect your portfolio from market volatility."
+                    },
+                    {
+                      "number": "03",
+                      "title": "Focus on Your Financial Goals",
+                      "description": "Every investment decision should be aligned with your financial goals—whether it's buying a home, funding your child's education, planning for retirement, or building generational wealth. Having clear, realistic goals helps you choose the right investment products and stay committed to your plan."
+                    },
+                    {
+                      "number": "04",
+                      "title": "Manage Risk Wisely",
+                      "description": "Understanding your risk appetite is essential for long-term success. A well-balanced portfolio considers your financial goals, time horizon, and comfort with market fluctuations. Regular portfolio reviews and rebalancing ensure that your investments remain aligned with your risk profile."
+                    },
+                    {
+                      "number": "05",
+                      "title": "Seek Professional Guidance",
+                      "description": "Partnering with an experienced investment advisor can provide valuable insights and help you make informed decisions. A professional can analyse your financial situation, suggest suitable investment options, and guide you through changing market conditions, giving you confidence and peace of mind."
+                    }
+                  ],
+                  "conclusionTitle": "Conclusion",
+                  "conclusionText": "Investing for the long term is a disciplined and strategic journey. By starting early, diversifying your portfolio, focusing on your goals, managing risk, and seeking professional guidance, you can build a stronger and more secure financial future. At NorthVale Capital, we are committed to helping you make smarter investment decisions and achieve your long-term wealth goals."
+                }
+              },
+              {
+                "slug": "plan-finances-secure-future",
+                "day": "08",
+                "monthYear": "Jun 2024",
+                "category": "FINANCIAL PLANNING",
+                "title": "How to Plan Your Finances for a Secure Future",
+                "description": "A step-by-step guide to managing your income, expenses, and savings for long-term financial security.",
+                "image": "/blog-2.webp",
+                "imageAlt": "Financial planning with model house and coins",
+                "buttonText": "Read More",
+                "href": "/blog/plan-finances-secure-future",
+                "details": {
+                  "fullDate": "08 Jun 2024",
+                  "author": "By Admin",
+                  "categoryLabel": "Financial Planning",
+                  "readTime": "5 Min Read",
+                  "titleLine1": "How to Plan Your Finances",
+                  "titleHighlight": "for a Secure Future",
+                  "intro": "A strong financial future begins with clarity over how money flows into and out of your household. When you align daily spending habits with structured savings and goal-based investing, financial security becomes an achievable milestone rather than a distant wish.",
+                  "points": [
+                    {
+                      "number": "01",
+                      "title": "Map Your Monthly Cash Flow",
+                      "description": "Track fixed obligations, discretionary spending, and net savings capacity so every rupee or dollar has a clear purpose before the month begins."
+                    },
+                    {
+                      "number": "02",
+                      "title": "Build a Dedicated Safety Reserve",
+                      "description": "Maintain three to six months of essential living expenses in liquid instruments to protect your long-term investments from unexpected emergencies."
+                    },
+                    {
+                      "number": "03",
+                      "title": "Prioritize High-Cost Debt Reduction",
+                      "description": "Eliminating high-interest liabilities frees up cash flow and immediately improves your net worth trajectory."
+                    },
+                    {
+                      "number": "04",
+                      "title": "Automate Goal-Based Investments",
+                      "description": "Set up recurring contributions toward retirement, education, and wealth creation so consistency never depends on market timing."
+                    },
+                    {
+                      "number": "05",
+                      "title": "Review Protection & Insurance Cover",
+                      "description": "Ensure life, health, and disability coverage keeps pace with your family's evolving responsibilities."
+                    }
+                  ],
+                  "conclusionTitle": "Conclusion",
+                  "conclusionText": "Sound financial planning turns uncertainty into confidence. With structured budgeting, automated investing, and periodic advisor reviews, you can protect your family today while building lasting wealth for tomorrow."
+                }
+              },
+              {
+                "slug": "retirement-planning-30s",
+                "day": "04",
+                "monthYear": "Sep 2024",
+                "category": "RETIREMENT",
+                "title": "The Importance of Retirement Planning in Your 30s",
+                "description": "Start early and enjoy a financially independent future. Learn why your 30s are the best time to plan for retirement.",
+                "image": "/blog-3.webp",
+                "imageAlt": "Dropping coin into pink piggy bank",
+                "buttonText": "Read More",
+                "href": "/blog/retirement-planning-30s",
+                "details": {
+                  "fullDate": "04 Sep 2024",
+                  "author": "By Admin",
+                  "categoryLabel": "Retirement Planning",
+                  "readTime": "5 Min Read",
+                  "titleLine1": "The Importance of Retirement",
+                  "titleHighlight": "Planning in Your 30s",
+                  "intro": "Your 30s are often filled with career growth, family milestones, and competing financial priorities. Yet this decade is also the single most valuable window to harness multi-decade compounding for a stress-free retirement.",
+                  "points": [
+                    {
+                      "number": "01",
+                      "title": "Leverage a 25-to-30 Year Horizon",
+                      "description": "Starting in your 30s allows compounding to do the heavy lifting, requiring far smaller monthly contributions than starting in your 40s."
+                    },
+                    {
+                      "number": "02",
+                      "title": "Maximize Employer & Tax-Advantaged Accounts",
+                      "description": "Capture every employer match and tax-deferred retirement allowance available to accelerate corpus growth."
+                    },
+                    {
+                      "number": "03",
+                      "title": "Embrace Growth-Oriented Allocations",
+                      "description": "With decades before retirement, your portfolio can weather short-term market volatility in pursuit of higher long-term equity returns."
+                    },
+                    {
+                      "number": "04",
+                      "title": "Increase Contributions with Income Growth",
+                      "description": "Commit a portion of every annual raise or bonus to your retirement fund to stay ahead of lifestyle inflation."
+                    },
+                    {
+                      "number": "05",
+                      "title": "Model Inflation-Adjusted Targets",
+                      "description": "Work with an advisor to estimate future healthcare and living costs so your target corpus reflects real purchasing power."
+                    }
+                  ],
+                  "conclusionTitle": "Conclusion",
+                  "conclusionText": "Every year you begin earlier adds tremendous momentum to your retirement independence. At NorthVale Capital, we help young professionals build practical retirement roadmaps that grow alongside their ambitions."
+                }
+              },
+              {
+                "slug": "manage-wealth-changing-economy",
+                "day": "28",
+                "monthYear": "Aug 2024",
+                "category": "WEALTH MANAGEMENT",
+                "title": "Tips to Manage Your Wealth in a Changing Economy",
+                "description": "Explore expert tips to protect and grow your wealth, even during market fluctuations and economic shifts.",
+                "image": "/blog-4.webp",
+                "imageAlt": "Financial charts and calculator on desk",
+                "buttonText": "Read More",
+                "href": "/blog/manage-wealth-changing-economy",
+                "details": {
+                  "fullDate": "28 Aug 2024",
+                  "author": "By Admin",
+                  "categoryLabel": "Wealth Management",
+                  "readTime": "6 Min Read",
+                  "titleLine1": "Tips to Manage Your Wealth",
+                  "titleHighlight": "in a Changing Economy",
+                  "intro": "Interest rate cycles, inflation shifts, and geopolitical headlines can test even seasoned investors. Managing wealth effectively through changing economic regimes requires discipline, liquidity awareness, and a focus on quality.",
+                  "points": [
+                    {
+                      "number": "01",
+                      "title": "Focus on Quality Balance Sheets",
+                      "description": "Businesses with durable cash flows, low leverage, and pricing power tend to weather economic slowdowns far better than speculative names."
+                    },
+                    {
+                      "number": "02",
+                      "title": "Keep Liquidity Buffers Intact",
+                      "description": "Holding adequate short-term liquidity prevents forced selling during market drawdowns and lets you deploy capital opportunistically."
+                    },
+                    {
+                      "number": "03",
+                      "title": "Rebalance Back to Target Weights",
+                      "description": "Systematic rebalancing trims assets that have run ahead and adds to undervalued segments without emotional guesswork."
+                    },
+                    {
+                      "number": "04",
+                      "title": "Diversify Across Geographies & Sectors",
+                      "description": "Broad exposure reduces concentration risk when specific domestic sectors face cyclical headwinds."
+                    },
+                    {
+                      "number": "05",
+                      "title": "Stay Anchored to Long-Term Objectives",
+                      "description": "Avoid reactive portfolio overhauls driven by short-term news; let your personal financial timeline guide every adjustment."
+                    }
+                  ],
+                  "conclusionTitle": "Conclusion",
+                  "conclusionText": "Economic cycles are temporary, but disciplined wealth management principles endure. Partnering with NorthVale Capital ensures your portfolio remains resilient, balanced, and positioned for long-term opportunity."
+                }
+              },
+              {
+                "slug": "tax-efficient-investing",
+                "day": "19",
+                "monthYear": "Oct 2024",
+                "category": "TAX STRATEGY",
+                "title": "Tax-Efficient Investing: Keeping More of Your Returns",
+                "description": "Learn how smart asset location and disciplined tax planning can significantly boost your net investment growth.",
+                "image": "/service-1.webp",
+                "imageAlt": "Tax-efficient investing with coin stacks",
+                "buttonText": "Read More",
+                "href": "/blog/tax-efficient-investing",
+                "details": {
+                  "fullDate": "19 Oct 2024",
+                  "author": "By Admin",
+                  "categoryLabel": "Tax Strategy",
+                  "readTime": "5 Min Read",
+                  "titleLine1": "Tax-Efficient Investing:",
+                  "titleHighlight": "Keeping More of Your Returns",
+                  "intro": "It is not just what your portfolio earns—it is what you keep after taxes. Thoughtful tax-aware investing can add meaningful basis points to your annual compounding without taking on extra market risk.",
+                  "points": [
+                    {
+                      "number": "01",
+                      "title": "Optimize Asset Location",
+                      "description": "Place tax-inefficient income assets inside tax-advantaged accounts while holding long-term growth equities in taxable accounts."
+                    },
+                    {
+                      "number": "02",
+                      "title": "Favor Long-Term Holding Periods",
+                      "description": "Minimizing unnecessary portfolio turnover reduces short-term capital gains and lets unrealized gains compound uninterrupted."
+                    },
+                    {
+                      "number": "03",
+                      "title": "Use Tax-Loss Harvesting",
+                      "description": "Offsetting realized gains with strategic loss harvesting turns temporary market dips into measurable tax savings."
+                    },
+                    {
+                      "number": "04",
+                      "title": "Plan Charitable & Family Gifting",
+                      "description": "Donating appreciated securities or using structured family gifting can fulfill philanthropic goals while lowering tax liability."
+                    },
+                    {
+                      "number": "05",
+                      "title": "Coordinate with Your Tax Advisor",
+                      "description": "Aligning investment decisions with your annual tax bracket ensures there are no surprises at filing time."
+                    }
+                  ],
+                  "conclusionTitle": "Conclusion",
+                  "conclusionText": "Proactive tax structuring is one of the most reliable levers in wealth creation. NorthVale Capital integrates tax efficiency into every stage of your investment strategy."
+                }
+              },
+              {
+                "slug": "building-emergency-fund",
+                "day": "14",
+                "monthYear": "Jul 2024",
+                "category": "PERSONAL FINANCE",
+                "title": "Building an Emergency Fund Before You Invest",
+                "description": "Understand why a liquid safety net is the foundation of every resilient wealth creation strategy.",
+                "image": "/service-2.webp",
+                "imageAlt": "Emergency fund jar with plant",
+                "buttonText": "Read More",
+                "href": "/blog/building-emergency-fund",
+                "details": {
+                  "fullDate": "14 Jul 2024",
+                  "author": "By Admin",
+                  "categoryLabel": "Personal Finance",
+                  "readTime": "4 Min Read",
+                  "titleLine1": "Building an Emergency Fund",
+                  "titleHighlight": "Before You Invest",
+                  "intro": "Before committing capital to long-term market investments, every household needs a dedicated financial shock absorber. An emergency fund protects both your peace of mind and your portfolio's compounding power.",
+                  "points": [
+                    {
+                      "number": "01",
+                      "title": "Calculate Essential Monthly Expenses",
+                      "description": "Sum housing, utilities, groceries, insurance, and loan EMIs to determine your baseline monthly survival number."
+                    },
+                    {
+                      "number": "02",
+                      "title": "Target Three to Six Months of Cover",
+                      "description": "Salaried professionals may aim for 3–6 months, while business owners or single-income households benefit from 6–12 months."
+                    },
+                    {
+                      "number": "03",
+                      "title": "Prioritize Liquidity Over High Yield",
+                      "description": "Keep emergency reserves in high-liquidity savings or liquid funds where capital is accessible within 24 hours without penalty."
+                    },
+                    {
+                      "number": "04",
+                      "title": "Separate It from Daily Spending",
+                      "description": "House your emergency fund in a dedicated account so it is never accidentally spent on routine purchases."
+                    },
+                    {
+                      "number": "05",
+                      "title": "Replenish Promptly After Use",
+                      "description": "Whenever you draw from the reserve for a genuine emergency, pause discretionary upgrades until the buffer is restored."
+                    }
+                  ],
+                  "conclusionTitle": "Conclusion",
+                  "conclusionText": "A strong emergency fund gives you the confidence to invest boldly for the long term, knowing short-term surprises will never derail your wealth plan."
+                }
+              },
+              {
+                "slug": "asset-allocation-market-cycles",
+                "day": "03",
+                "monthYear": "May 2024",
+                "category": "PORTFOLIO",
+                "title": "Understanding Asset Allocation Across Market Cycles",
+                "description": "See how balancing equities, fixed income, and alternatives reduces volatility without sacrificing long-term gains.",
+                "image": "/service-3.webp",
+                "imageAlt": "Asset allocation chart analysis",
+                "buttonText": "Read More",
+                "href": "/blog/asset-allocation-market-cycles",
+                "details": {
+                  "fullDate": "03 May 2024",
+                  "author": "By Admin",
+                  "categoryLabel": "Portfolio Strategy",
+                  "readTime": "6 Min Read",
+                  "titleLine1": "Understanding Asset Allocation",
+                  "titleHighlight": "Across Market Cycles",
+                  "intro": "Asset allocation—not individual security picking—drives the majority of long-term portfolio outcomes. Understanding how different asset classes behave across economic expansions and contractions is key to steady wealth growth.",
+                  "points": [
+                    {
+                      "number": "01",
+                      "title": "Match Allocation to Time Horizon",
+                      "description": "Longer horizons allow higher equity weights, while near-term goals require stability from high-grade fixed income."
+                    },
+                    {
+                      "number": "02",
+                      "title": "Combine Low-Correlation Assets",
+                      "description": "Pairing equities with sovereign bonds, gold, or real assets cushions drawdowns when one market segment stumbles."
+                    },
+                    {
+                      "number": "03",
+                      "title": "Avoid Chasing Recent Winners",
+                      "description": "Yesterday's top-performing asset class rarely leads the next cycle; disciplined diversification keeps you balanced."
+                    },
+                    {
+                      "number": "04",
+                      "title": "Rebalance on Schedule or Thresholds",
+                      "description": "Set clear drift bands (such as +/- 5%) to systematically lock in gains and restore target risk."
+                    },
+                    {
+                      "number": "05",
+                      "title": "Evolve as Life Milestones Change",
+                      "description": "Gradually shift toward capital preservation as major goals like retirement or business exits draw closer."
+                    }
+                  ],
+                  "conclusionTitle": "Conclusion",
+                  "conclusionText": "Well-crafted asset allocation smooths the investment journey and keeps you invested through every market cycle. NorthVale Capital builds tailored multi-asset portfolios designed for enduring performance."
+                }
+              },
+              {
+                "slug": "estate-planning-essentials",
+                "day": "22",
+                "monthYear": "Apr 2024",
+                "category": "ESTATE PLANNING",
+                "title": "Estate Planning Essentials for Growing Families",
+                "description": "Key steps to protect your family's future, organize beneficiaries, and ensure smooth generational wealth transfer.",
+                "image": "/service-4.webp",
+                "imageAlt": "Estate planning model house and coins",
+                "buttonText": "Read More",
+                "href": "/blog/estate-planning-essentials",
+                "details": {
+                  "fullDate": "22 Apr 2024",
+                  "author": "By Admin",
+                  "categoryLabel": "Estate Planning",
+                  "readTime": "5 Min Read",
+                  "titleLine1": "Estate Planning Essentials",
+                  "titleHighlight": "for Growing Families",
+                  "intro": "Estate planning is not only for retirees—it is an essential act of care for any growing family. Putting clear legal and financial structures in place ensures your loved ones are protected no matter what tomorrow brings.",
+                  "points": [
+                    {
+                      "number": "01",
+                      "title": "Draft a Clear, Updated Will",
+                      "description": "Specify how assets should be distributed and appoint trusted guardians for minor children."
+                    },
+                    {
+                      "number": "02",
+                      "title": "Audit Account Nominees & Beneficiaries",
+                      "description": "Verify that bank accounts, investments, and insurance policies reflect your current family structure."
+                    },
+                    {
+                      "number": "03",
+                      "title": "Consider Family Trusts Where Appropriate",
+                      "description": "Trusts can provide privacy, structured payouts for young heirs, and seamless business succession."
+                    },
+                    {
+                      "number": "04",
+                      "title": "Organize a Central Asset Inventory",
+                      "description": "Maintain a secure, accessible record of accounts, policies, and advisor contacts for your family."
+                    },
+                    {
+                      "number": "05",
+                      "title": "Review Every Major Life Event",
+                      "description": "Revisit your estate documents after marriage, the birth of a child, property purchases, or business transitions."
+                    }
+                  ],
+                  "conclusionTitle": "Conclusion",
+                  "conclusionText": "Thoughtful estate planning turns wealth into a lasting family legacy. Our advisors at NorthVale Capital work alongside your legal team to keep every detail aligned."
+                }
+              }
+            ]
+          }
+        }
+      },
+      "Contact": {
+        "variants": {
+          "AgrivitaContact1": {
+            "eyebrow": "GET IN TOUCH",
+            "titleLine1": "Let's Build Your",
+            "titleHighlight": "Financial Future Together",
+            "description": "Have questions, need expert advice, or want to discuss your financial goals? Our team is here to help. Reach out to us and we'll get back to you as soon as possible.",
+            "infoCards": [
+              {
+                "icon": "phone",
+                "title": "Call Us",
+                "value": "+1 000-000-000",
+                "subtitle": "Mon - Sat : 9:00 AM - 6:00 PM",
+                "href": "tel:+1000000000"
+              },
+              {
+                "icon": "email",
+                "title": "Email Us",
+                "value": "info@xyz.com",
+                "subtitle": "We reply within 24 hours",
+                "href": "mailto:info@xyz.com"
+              },
+              {
+                "icon": "location",
+                "title": "Our Office",
+                "value": "New York, NY, USA",
+                "subtitle": "Meet us at our office"
+              }
+            ],
+            "form": {
+              "title": "Send Us a Message",
+              "subtitle": "Fill out the form and our team will get back to you shortly.",
+              "namePlaceholder": "Your Name*",
+              "emailPlaceholder": "Your Email*",
+              "phonePlaceholder": "Your Phone*",
+              "servicePlaceholder": "Select Service*",
+              "serviceOptions": [
+                "Wealth Management",
+                "Retirement Planning",
+                "Investments Advisory",
+                "Estate & Legacy Planning",
+                "Tax Planning & Structuring"
+              ],
+              "messagePlaceholder": "Your Message*",
+              "consentLabel": "I agree to be contacted by NorthVale Capital.",
+              "submitText": "Submit Enquiry",
+              "securityNote": "Your information is secure and will never be shared.",
+              "successMessage": "Thank you for your enquiry. Our advisory team will contact you shortly."
+            },
+            "office": {
+              "title": "Our Office",
+              "companyName": "NorthVale Capital Pvt. Ltd.",
+              "address": "450 Lexington Ave, New York, NY 10017, USA",
+              "phone": "+1 000-000-000",
+              "phoneHref": "tel:+1000000000",
+              "email": "info@xyz.com",
+              "emailHref": "mailto:info@xyz.com",
+              "hours": "Mon - Sat : 9:00 AM - 6:00 PM",
+              "image": "/about.webp",
+              "imageAlt": "NorthVale Capital New York Office",
+              "mapEmbedUrl": "https://www.google.com/maps?q=450+Lexington+Ave+New+York+NY+10017&output=embed",
+              "mapTitle": "NorthVale Capital New York Office Map"
+            }
+          }
+        }
+      },
+      "FAQ": {
+        "variants": {
+          "AgrivitaFAQ1": {
+            "eyebrow": "FAQS",
+            "titleLine1": "Frequently Asked",
+            "titleHighlight": "Questions",
+            "description": "Find quick answers to common questions about our investment advisory services, onboarding process, and portfolio management.",
+            "items": [
+              {
+                "question": "How do I get started with an investment plan?",
+                "answer": "You can schedule an initial consultation through our Contact page or call us directly. Our advisors will understand your goals, risk tolerance, and timeline before recommending a tailored strategy."
+              },
+              {
+                "question": "What types of clients do you work with?",
+                "answer": "We advise individuals, growing families, working professionals, retirees, and business owners looking for structured wealth management, retirement planning, and tax-efficient investing."
+              },
+              {
+                "question": "How are portfolios monitored and rebalanced?",
+                "answer": "We continuously monitor market conditions and review your asset allocation quarterly, rebalancing systematically when weights drift from your target risk profile."
+              },
+              {
+                "question": "Are my personal and financial details kept confidential?",
+                "answer": "Yes. Client privacy and data security are fundamental to our practice. Your information is encrypted and never shared with third parties."
+              },
+              {
+                "question": "Can I customize my retirement or tax strategy?",
+                "answer": "Every plan is built around your specific income sources, tax bracket, family responsibilities, and long-term milestones."
+              },
+              {
+                "question": "How can I reach your advisory team for support?",
+                "answer": "You can reach us by phone at +1 000-000-000, by email at info@xyz.com, or through the enquiry form on our Contact page."
+              }
+            ],
+            "helpTitle": "Still Have Questions?",
+            "helpDescription": "Our advisory team is ready to help you with personalized guidance for your financial goals.",
+            "helpButtonText": "Contact Us",
+            "helpButtonHref": "/contact"
+          }
+        }
+      }
+    }
+  }
+}
